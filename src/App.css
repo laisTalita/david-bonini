@@ -1,0 +1,237 @@
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.containerWidth{
+  width: 100%;
+    max-width: 1700px;
+    margin: auto;   
+     padding: 1.2em;
+     padding-bottom: 0%;
+
+}
+.containerPseuHeader {
+    width: 92%;
+    margin: 1em auto 0;
+    border-radius: 30px 0 30px 0;
+    background-image: linear-gradient(
+        100deg,
+        #006dcc6d 0%,
+        #E6EDF5 40%,
+        #E6EDF5 90%,
+        #006dcc75 99%
+    );
+}
+
+.header-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+.container-logo {
+    width: 45%;
+    max-width: 200px;
+}
+
+.container-logo img {
+    width: 100%;
+    height: auto;
+}
+
+a{
+    text-decoration: none;
+}
+.menu-toggle {
+    display: block;
+    background: var(--color-background);
+    cursor: pointer;
+    border-radius: 70px;
+    border: 1px solid rgba(128, 128, 128, 0.167);
+    padding: 1em 1.3em;
+    font-weight: 600;
+    font-size: 0.9em;
+}
+
+.nav-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 500px;
+    padding: 1.5em;
+    background: var(--color-background-light);
+    z-index: 10;
+    border-radius: 20px 0 20px 0;
+    box-shadow: 1px 2px 3px rgba(128, 128, 128, 0.122);
+}
+
+.nav-menu.active {
+    display: block;
+}
+
+.nav-menu ul {
+    display: flex;
+    flex-direction: column;
+    gap: 2.3em;
+    list-style: none;
+}
+
+.nav-menu li a {
+    text-decoration: none;
+    color: var(--color-text-secondary);
+    padding-bottom: 0.6em;
+    position: relative;
+
+}
+.nav-menu li a.active {
+    color: var(--color-text-primary);
+}
+.nav-menu li a.active::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: var(--color-accent-blue);
+    border-radius: 10px;
+
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: linhaEntrar 0.6s ease forwards;
+}
+
+@keyframes linhaEntrar {
+    to {
+        transform: scaleX(1);
+    }
+}
+
+.agendarWhats {
+    background-image: linear-gradient(
+        160deg,
+        #00a0ccde 5%,
+        #0264b9 40%,
+        #006dccb5 99%
+    );
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4em;
+    border-radius: 30px;
+    padding: 1.1em 1.6em;
+    color: var(--color-background);
+    font-weight: 600;
+    border: none;
+    font-size: 0.9em;
+    text-shadow: 1px 1px rgba(0, 0, 0, 0.068);
+    cursor: pointer;
+}
+
+.nav-menu > .agendarWhats {
+    display: flex;
+    margin: 2em auto 0;
+}
+.agendarWhatsDesktop {
+    display: none;
+}
+
+@media (min-width: 992px) {
+    .header-container {
+        gap: 1em;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .nav-menu {
+        display: flex;
+        position: static;
+        transform: none;
+        width: 34%;
+        min-width: 0;
+        padding: 0;
+        background: transparent;
+        box-shadow: none;
+    }
+
+    .nav-menu ul {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .nav-menu .agendarWhats {
+        display: none;
+    }
+
+    .agendarWhatsDesktop {
+        display: inline-flex;
+        flex-shrink: 0;
+        margin: 0;
+    }
+    
+
+
+}
+@media (min-width: 1400px) {
+    .nav-menu {
+        width: 30%;
+        max-width: 450px;
+        
+}
+.containerWidth{
+    padding: 2em;
+    padding-bottom: 0em;
+}
+
+.nav-menu li a {
+    font-size: 1.1em;
+}
+}
+@media(min-width:1500px){
+    .containerWidth{
+    padding: 3em;
+    padding-top: 1.1em;
+    padding-bottom: 0em;
+}
+.containerPseuHeader {
+   
+    background-image: linear-gradient(
+        150deg,
+        #006dcc6d 0%,
+        #E6EDF5 40%,
+        #E6EDF5 70%,
+        #006dcc75 85%
+    );
+}
+
+
+}
+@media(min-width:1550px){
+    .containerWidth{
+    padding: 4em;
+    padding-top: 2em;
+    padding-bottom: 0em;
+}
+
+}
+@media(min-width:1600px){
+.containerWidth{
+    padding: 5em;
+    padding-top: 2em;
+    padding-bottom: 0em;
+}
+
+
+}

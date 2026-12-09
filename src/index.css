@@ -1,0 +1,194 @@
+:root {
+  /* Cores */
+  --color-text-primary: #0a0a0a;
+  --color-text-secondary: #666666;
+  --color-background: #ffffff;
+  --color-background-light: #f5f5f5;
+
+  --color-accent-blue: #006ccc;
+  --color-accent-blue-light: #E6EDF5;
+  --color-accent-blue-dark: #001a4d;
+
+  --color-dark-navy: #1a1f3e;
+  --color-border-light: rgba(26, 26, 26, 0.1);
+  --font-satoshi: "Satoshi", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+html, body{
+    background-color: var(--color-background-light);
+    background-image: linear-gradient(to bottom,#E6EDF5 10%, #f5f5f5);
+    font-family: var(--font-satoshi);
+}
+.container-logo{
+    width: 43%;
+    max-width: 170px;
+}.container-logo img{
+    width: 100%;
+    height: auto;
+}
+.hero> div{
+  margin: 2.6em 0em;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  max-width: 600px;
+}
+.hero .etiqueta{
+  color: var(--color-accent-blue);
+  font-size: 0.95em;
+  font-weight: 600;
+}
+.hero .titulo{
+  font-size: 2.38em;
+  line-height: 1.1em;
+  font-weight: 600;
+}
+.hero .descricao{
+  color: var(--color-text-primary);
+  font-size: 1.13em;
+  font-weight: 300;
+  line-height: 1.6em;
+  text-shadow: 0px 0px 1px rgba(0, 0, 0, 0.765);
+  max-width: 520px;
+}
+.hero-botoes{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.2em;
+}
+.hero .agendarWhats{
+   gap:0.6em;
+    padding: 0.9em 1.6em;
+    color: var(--color-background);
+    font-weight: bold;
+    border: none;
+    font-size: 0.94em;
+}
+.hero .agendarWhats svg {
+  width: 25px;
+  height: 25px;
+}
+.agendarWhats--icone {
+  height: 45px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border: 1px solid var(--color-border-light);
+  border-radius: 50%;
+  width: 45px;
+}
+
+.lucide-phone {
+  flex-shrink: 0;
+  width: 15px !important;
+  height: 15px !important;
+  color: var(--color-text-primary);
+}
+.hero-child-botoes.aberto {
+  margin-top: 0.8em;
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+}
+.hero-child-botoes .agendarWhats {
+    background: var(--color-background);
+    border-radius: 30px;
+    padding: 0.9em 1.6em;
+    color: var(--color-text-primary);
+    font-weight: bold;
+    border: none;
+    font-size: 1em;
+    cursor: pointer;
+}
+.textoAuxiliar{
+  font-size: 0.9em;
+}
+hr{
+  margin-top: 1.2em;
+  color: #6666661a;
+}
+.textoNormal{
+  line-height: 1.5em;
+  max-width: 532px;
+}
+.hero > img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  max-height: 500px;
+ 
+}
+ @media (min-width:992px) {
+  .hero> div{
+  gap: 1em;
+  align-self: center;
+  max-width: none;
+  width: 50%;
+  margin: 4em 0em;
+}
+.hero > img{
+  width: 50%;
+  align-self: flex-end;
+}
+.hero-botoes {
+  justify-content: start;
+  gap: 0.7em;
+}
+.hero{
+  display: flex;
+  flex-direction: row;
+  height: 70vh;
+  min-height: 600px;
+}
+.hero-child-botoes.aberto{
+  margin-top: 0em !important;
+}
+
+ 
+
+} @media (min-width:1200px) {
+  .hero .descricao{
+  font-size: 1.3em;
+}
+.hero .titulo{
+  font-size: 3.3em;
+  line-height: 1.1em;
+  max-width: 532px;
+}
+.hero > img {
+  max-height: 600px;
+}
+}
+@media (min-width: 1500px){
+   .hero .titulo {
+    font-size: 3.7em;
+    max-width: 630px;
+  }
+  .hero{
+  display: flex;
+  flex-direction: row;
+  height: 87vh;
+  min-height: 600px;
+  max-height: 760px;
+}
+
+}
+@media(min-width:1550px){
+   .hero .titulo {
+    font-size: 4em;
+    line-height: 1.1em;
+    max-width: 650px;
+  }
+}
+ @media (min-width:1600px) {
+  .hero> div{
+  gap: 1em;
+  max-width: none;
+  width: 50%;
+  margin: 6em 0em;
+}
+ }
